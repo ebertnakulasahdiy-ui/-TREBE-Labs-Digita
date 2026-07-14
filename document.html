@@ -1,0 +1,284 @@
+﻿<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Konverter Dokumen — Konversi PDF, Word, Excel, PowerPoint dengan cepat dan mudah.">
+    <meta name="theme-color" content="#0B0B0B">
+    <title>Konverter Dokumen — TREBE Labs Digita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="category.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <span class="sidebar-brand">TREBE</span>
+            <button class="sidebar-close" id="sidebarClose" aria-label="Tutup menu"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="index.html" class="nav-item active" data-page="fitur"><span class="nav-icon nav-icon--accent"><i class="bi bi-grid-fill"></i></span><span>Fitur</span></a></li>
+                <li><a href="index.html" class="nav-item" data-page="beranda"><span class="nav-icon"><i class="bi bi-house-door-fill"></i></span><span>Beranda</span></a></li>
+                <li><a href="#" class="nav-item" data-page="profil"><span class="nav-icon"><i class="bi bi-person-fill"></i></span><span>Profil</span></a></li>
+                <li><a href="#" class="nav-item" data-page="pengaturan"><span class="nav-icon"><i class="bi bi-gear-fill"></i></span><span>Pengaturan</span></a></li>
+            </ul>
+        </nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="app-header">
+            <div class="header-left">
+                <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu"><i class="bi bi-list"></i></button>
+                <a href="index.html" class="header-logo">
+                    <span class="logo-icon"><i class="bi bi-cpu-fill"></i></span>
+                    <span class="logo-text"><span class="logo-primary">TREBE</span><span class="logo-secondary">Labs Digita</span></span>
+                </a>
+            </div>
+            <div class="header-center">
+                <div class="search-box">
+                    <i class="bi bi-search search-icon"></i>
+                    <input type="search" id="toolSearch" class="search-input" placeholder="Cari tools dokumen..." autocomplete="off" aria-label="Cari tools">
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle tema">
+                    <i class="bi bi-sun-fill theme-icon--light"></i>
+                    <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                    <i class="bi bi-moon-fill theme-icon--dark"></i>
+                </button>
+                <button class="avatar-btn" aria-label="Profil"><div class="avatar"><i class="bi bi-person-fill"></i></div></button>
+            </div>
+        </header>
+
+        <!-- CONTENT -->
+        <main class="cat-content-area">
+            <!-- Breadcrumb -->
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="index.html">Dashboard</a>
+                <span class="separator"><i class="bi bi-chevron-right"></i></span>
+                <span class="current">Konverter Dokumen</span>
+            </nav>
+
+            <!-- Page Header -->
+            <div class="page-header">
+                <div class="page-header-top">
+                    <div class="page-header-icon"><i class="bi bi-file-earmark-text-fill"></i></div>
+                    <h1>Konverter Dokumen</h1>
+                </div>
+                <p>Konversi format dokumen PDF, Word, Excel, dan PowerPoint dengan cepat.</p>
+            </div>
+
+            <!-- Toolbar -->
+            <div class="toolbar">
+                <div class="toolbar-search">
+                    <i class="bi bi-search search-icon"></i>
+                    <input type="search" id="toolSearch2" placeholder="Cari tools..." autocomplete="off">
+                </div>
+                <div class="filter-chips">
+                    <button class="filter-chip active" data-filter="all">Semua</button>
+                    <button class="filter-chip" data-filter="ready">Ready</button>
+                    <button class="filter-chip" data-filter="soon">Coming Soon</button>
+                    <button class="filter-chip" data-filter="favorite">⭐ Favorit</button>
+                </div>
+            </div>
+
+            <!-- Tools Count -->
+            <div class="tools-count" id="toolsCount"></div>
+
+            <!-- Empty State -->
+            <div class="cat-empty-state" id="catEmptyState" hidden>
+                <i class="bi bi-search"></i>
+                <p>Tools tidak ditemukan</p>
+            </div>
+
+            <!-- Tool Grid -->
+            <div class="tool-grid" id="toolGrid">
+
+                <a href="#" class="tool-card" data-name="PDF to JPG" data-tags="pdf jpg convert image" data-status="ready" data-tool-id="doc-pdf-jpg">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-image"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">PDF → JPG</h3><p class="tool-card-desc">Konversi halaman PDF menjadi gambar JPG</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-pdf-jpg" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="PDF to PNG" data-tags="pdf png convert image" data-status="ready" data-tool-id="doc-pdf-png">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-image"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">PDF → PNG</h3><p class="tool-card-desc">Konversi halaman PDF menjadi gambar PNG</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-pdf-png" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="JPG to PDF" data-tags="jpg pdf convert image" data-status="ready" data-tool-id="doc-jpg-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-pdf"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">JPG → PDF</h3><p class="tool-card-desc">Gabungkan gambar JPG menjadi file PDF</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-jpg-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="PNG to PDF" data-tags="png pdf convert image" data-status="ready" data-tool-id="doc-png-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-pdf"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">PNG → PDF</h3><p class="tool-card-desc">Gabungkan gambar PNG menjadi file PDF</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-png-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Word to PDF" data-tags="word docx pdf convert office" data-status="ready" data-tool-id="doc-word-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-word"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Word → PDF</h3><p class="tool-card-desc">Konversi dokumen Word ke format PDF</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-word-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="PDF to Word" data-tags="pdf word docx convert office" data-status="ready" data-tool-id="doc-pdf-word">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-word"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">PDF → Word</h3><p class="tool-card-desc">Konversi PDF kembali ke format Word</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-pdf-word" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Excel to PDF" data-tags="excel xlsx pdf convert office" data-status="ready" data-tool-id="doc-excel-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-excel"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Excel → PDF</h3><p class="tool-card-desc">Konversi spreadsheet Excel ke PDF</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-excel-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="PDF to Excel" data-tags="pdf excel xlsx convert office" data-status="ready" data-tool-id="doc-pdf-excel">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-excel"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">PDF → Excel</h3><p class="tool-card-desc">Ekstrak tabel PDF ke spreadsheet Excel</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-pdf-excel" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="PowerPoint to PDF" data-tags="powerpoint pptx pdf convert office" data-status="ready" data-tool-id="doc-ppt-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-ppt"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">PowerPoint → PDF</h3><p class="tool-card-desc">Konversi presentasi ke format PDF</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-ppt-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Merge PDF" data-tags="merge gabung pdf combine" data-status="ready" data-tool-id="doc-merge-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-files"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Merge PDF</h3><p class="tool-card-desc">Gabungkan beberapa file PDF menjadi satu</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-merge-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Split PDF" data-tags="split pisah pdf" data-status="ready" data-tool-id="doc-split-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-scissors"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Split PDF</h3><p class="tool-card-desc">Pisahkan halaman PDF menjadi file terpisah</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-split-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Compress PDF" data-tags="compress kompres pdf reduce size" data-status="ready" data-tool-id="doc-compress-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-zip"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Compress PDF</h3><p class="tool-card-desc">Perkecil ukuran file PDF tanpa kehilangan kualitas</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-compress-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Rotate PDF" data-tags="rotate putar pdf" data-status="ready" data-tool-id="doc-rotate-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-arrow-repeat"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Rotate PDF</h3><p class="tool-card-desc">Putar halaman PDF sesuai kebutuhan</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-rotate-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Unlock PDF" data-tags="unlock buka kunci password pdf" data-status="soon" data-tool-id="doc-unlock-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-unlock"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Unlock PDF</h3><p class="tool-card-desc">Hapus password dari file PDF</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span>
+                    <button class="fav-btn" data-tool-id="doc-unlock-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Lock PDF" data-tags="lock kunci password protect pdf" data-status="soon" data-tool-id="doc-lock-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-lock"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Lock PDF</h3><p class="tool-card-desc">Lindungi PDF dengan password</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span>
+                    <button class="fav-btn" data-tool-id="doc-lock-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="OCR PDF" data-tags="ocr scan text recognition pdf" data-status="soon" data-tool-id="doc-ocr-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-eye"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">OCR PDF</h3><p class="tool-card-desc">Kenali teks dari PDF scan dengan OCR</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span>
+                    <button class="fav-btn" data-tool-id="doc-ocr-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="PDF to Text" data-tags="pdf text extract teks" data-status="ready" data-tool-id="doc-pdf-text">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-text"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">PDF to Text</h3><p class="tool-card-desc">Ekstrak seluruh teks dari file PDF</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-pdf-text" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Extract Images" data-tags="extract images gambar pdf" data-status="ready" data-tool-id="doc-extract-img">
+                    <div class="tool-card-icon"><i class="bi bi-images"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Extract Images</h3><p class="tool-card-desc">Ambil semua gambar dari file PDF</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-extract-img" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Delete Pages" data-tags="delete hapus pages halaman pdf" data-status="ready" data-tool-id="doc-delete-pages">
+                    <div class="tool-card-icon"><i class="bi bi-trash3"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Delete Pages</h3><p class="tool-card-desc">Hapus halaman tertentu dari PDF</p></div>
+                    <span class="badge-status badge-ready">Ready</span>
+                    <button class="fav-btn" data-tool-id="doc-delete-pages" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Add Watermark" data-tags="watermark tanda air pdf" data-status="soon" data-tool-id="doc-watermark">
+                    <div class="tool-card-icon"><i class="bi bi-droplet-half"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Add Watermark</h3><p class="tool-card-desc">Tambahkan watermark ke halaman PDF</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span>
+                    <button class="fav-btn" data-tool-id="doc-watermark" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Sign PDF" data-tags="sign tanda tangan pdf signature" data-status="soon" data-tool-id="doc-sign-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-pen"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Sign PDF</h3><p class="tool-card-desc">Tanda tangani dokumen PDF digital</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span>
+                    <button class="fav-btn" data-tool-id="doc-sign-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Fill PDF" data-tags="fill isi form formulir pdf" data-status="soon" data-tool-id="doc-fill-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-pencil-square"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Fill PDF</h3><p class="tool-card-desc">Isi formulir PDF secara online</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span>
+                    <button class="fav-btn" data-tool-id="doc-fill-pdf" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="PDF to HTML" data-tags="pdf html convert web" data-status="soon" data-tool-id="doc-pdf-html">
+                    <div class="tool-card-icon"><i class="bi bi-filetype-html"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">PDF → HTML</h3><p class="tool-card-desc">Konversi PDF ke format halaman web</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span>
+                    <button class="fav-btn" data-tool-id="doc-pdf-html" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+                <a href="#" class="tool-card" data-name="Number Pages" data-tags="number nomor halaman pdf" data-status="soon" data-tool-id="doc-number-pages">
+                    <div class="tool-card-icon"><i class="bi bi-123"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Number Pages</h3><p class="tool-card-desc">Tambahkan nomor halaman otomatis ke PDF</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span>
+                    <button class="fav-btn" data-tool-id="doc-number-pages" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="category.js"></script>
+<script src="core.js"></script>
+</body>
+</html>

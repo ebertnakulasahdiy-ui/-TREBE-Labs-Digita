@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SEO Tools — Kumpulan tools optimasi mesin pencari lengkap untuk meningkatkan ranking website Anda.">
+    <meta name="keywords" content="SEO tools, meta tag generator, schema markup, robots txt, sitemap, open graph">
+    <meta name="author" content="TREBE Labs">
+    <meta name="theme-color" content="#0B0B0B">
+    <meta property="og:title" content="SEO Tools — TREBE Labs Digita">
+    <meta property="og:description" content="20+ tools SEO profesional untuk optimalkan visibilitas website Anda di mesin pencari.">
+    <meta property="og:type" content="website">
+    <title>SEO Tools — TREBE Labs Digita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../category.css">
+</head>
+<body>
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <span class="sidebar-brand">TREBE</span>
+            <button class="sidebar-close" id="sidebarClose" aria-label="Tutup menu"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="../index.html" class="nav-item active"><span class="nav-icon nav-icon--accent"><i class="bi bi-grid-fill"></i></span><span>Fitur</span></a></li>
+                <li><a href="../index.html" class="nav-item"><span class="nav-icon"><i class="bi bi-house-door-fill"></i></span><span>Beranda</span></a></li>
+                <li><a href="#" class="nav-item"><span class="nav-icon"><i class="bi bi-person-fill"></i></span><span>Profil</span></a></li>
+                <li><a href="#" class="nav-item"><span class="nav-icon"><i class="bi bi-gear-fill"></i></span><span>Pengaturan</span></a></li>
+            </ul>
+        </nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="main-wrapper">
+        <header class="app-header">
+            <div class="header-left">
+                <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu"><i class="bi bi-list"></i></button>
+                <a href="../index.html" class="header-logo">
+                    <span class="logo-icon"><i class="bi bi-cpu-fill"></i></span>
+                    <span class="logo-text"><span class="logo-primary">TREBE</span><span class="logo-secondary">Labs Digita</span></span>
+                </a>
+            </div>
+            <div class="header-center">
+                <div class="search-box">
+                    <i class="bi bi-search search-icon"></i>
+                    <input type="search" class="search-input" placeholder="Cari SEO tools..." autocomplete="off" aria-label="Cari tools">
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle tema">
+                    <i class="bi bi-sun-fill theme-icon--light"></i>
+                    <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                    <i class="bi bi-moon-fill theme-icon--dark"></i>
+                </button>
+                <button class="avatar-btn" aria-label="Profil"><div class="avatar"><i class="bi bi-person-fill"></i></div></button>
+            </div>
+        </header>
+
+        <main class="cat-content-area">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="../index.html">Dashboard</a>
+                <span class="separator"><i class="bi bi-chevron-right"></i></span>
+                <span class="current">SEO Tools</span>
+            </nav>
+
+            <div class="page-header">
+                <div class="page-header-top">
+                    <div class="page-header-icon"><i class="bi bi-bar-chart-line-fill"></i></div>
+                    <h1>SEO Tools</h1>
+                </div>
+                <p>Alat optimasi lengkap untuk meningkatkan performa dan visibilitas website di mesin pencari.</p>
+            </div>
+
+            <div class="toolbar">
+                <div class="toolbar-search">
+                    <i class="bi bi-search search-icon"></i>
+                    <input type="search" id="toolSearch2" placeholder="Cari tools SEO..." autocomplete="off">
+                </div>
+                <div class="filter-chips">
+                    <button class="filter-chip active" data-filter="all">Semua</button>
+                    <button class="filter-chip" data-filter="ready">Ready</button>
+                    <button class="filter-chip" data-filter="soon">Coming Soon</button>
+                    <button class="filter-chip" data-filter="favorite">⭐ Favorit</button>
+                </div>
+            </div>
+            <div class="tools-count" id="toolsCount"></div>
+            <div class="cat-empty-state" id="catEmptyState" hidden><i class="bi bi-search"></i><p>Tools tidak ditemukan</p></div>
+
+            <div class="tool-grid" id="toolGrid">
+                <a href="#" class="tool-card" data-name="Meta Tag Generator" data-tags="meta tag title description seo html" data-status="ready" data-tool-id="seo-meta">
+                    <div class="tool-card-icon"><i class="bi bi-tags"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Meta Tag Generator</h3><p class="tool-card-desc">Buat meta tag SEO yang optimal</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="seo-meta" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Open Graph Generator" data-tags="open graph og facebook share preview" data-status="ready" data-tool-id="seo-og">
+                    <div class="tool-card-icon"><i class="bi bi-share"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Open Graph Generator</h3><p class="tool-card-desc">Optimasi preview saat dibagikan</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="seo-og" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Twitter Card Generator" data-tags="twitter card x meta preview" data-status="ready" data-tool-id="seo-twitter">
+                    <div class="tool-card-icon"><i class="bi bi-twitter-x"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Twitter Card Generator</h3><p class="tool-card-desc">Buat meta tag khusus Twitter/X</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="seo-twitter" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Schema JSON-LD Generator" data-tags="schema json-ld rich snippet structured data" data-status="ready" data-tool-id="seo-schema">
+                    <div class="tool-card-icon"><i class="bi bi-braces"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Schema JSON-LD</h3><p class="tool-card-desc">Buat structured data untuk Rich Snippet</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="seo-schema" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Robots.txt Generator" data-tags="robots txt crawl seo bot" data-status="ready" data-tool-id="seo-robots">
+                    <div class="tool-card-icon"><i class="bi bi-robot"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Robots.txt Generator</h3><p class="tool-card-desc">Atur akses crawler mesin pencari</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="seo-robots" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Canonical Tag Generator" data-tags="canonical url tag duplikat" data-status="ready" data-tool-id="seo-canonical">
+                    <div class="tool-card-icon"><i class="bi bi-link-45deg"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Canonical Generator</h3><p class="tool-card-desc">Hindari duplikasi konten dengan canonical</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="seo-canonical" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Keyword Density Checker" data-tags="keyword density kepadatan analisa" data-status="ready" data-tool-id="seo-density">
+                    <div class="tool-card-icon"><i class="bi bi-percent"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Keyword Density</h3><p class="tool-card-desc">Cek kepadatan keyword pada konten</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="seo-density" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="SEO Slug Generator" data-tags="slug url seo permalink" data-status="ready" data-tool-id="seo-slug">
+                    <div class="tool-card-icon"><i class="bi bi-link"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Slug Generator</h3><p class="tool-card-desc">Buat URL slug SEO-friendly</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="seo-slug" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="SERP Preview" data-tags="serp preview google search hasil" data-status="ready" data-tool-id="seo-serp">
+                    <div class="tool-card-icon"><i class="bi bi-google"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">SERP Preview</h3><p class="tool-card-desc">Preview tampilan di hasil pencarian Google</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="seo-serp" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Heading Checker" data-tags="heading h1 h2 h3 struktur seo" data-status="ready" data-tool-id="seo-heading">
+                    <div class="tool-card-icon"><i class="bi bi-type-h1"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Heading Checker</h3><p class="tool-card-desc">Analisa struktur heading halaman</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="seo-heading" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Image Alt Generator" data-tags="image alt text gambar aksesibilitas" data-status="ready" data-tool-id="seo-alt">
+                    <div class="tool-card-icon"><i class="bi bi-image"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Image Alt Generator</h3><p class="tool-card-desc">Buat teks alternatif gambar yang optimal</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="seo-alt" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Sitemap XML Generator" data-tags="sitemap xml peta situs" data-status="soon" data-tool-id="seo-sitemap">
+                    <div class="tool-card-icon"><i class="bi bi-diagram-3"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Sitemap Generator</h3><p class="tool-card-desc">Buat peta situs XML otomatis</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="seo-sitemap" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Page SEO Audit" data-tags="audit seo page checker analisa" data-status="soon" data-tool-id="seo-audit">
+                    <div class="tool-card-icon"><i class="bi bi-speedometer2"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Page SEO Audit</h3><p class="tool-card-desc">Analisis SEO On-Page lengkap</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="seo-audit" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Redirect Generator" data-tags="redirect 301 302 htaccess nginx" data-status="ready" data-tool-id="seo-redirect">
+                    <div class="tool-card-icon"><i class="bi bi-arrow-right-circle"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Redirect Generator</h3><p class="tool-card-desc">Buat kode redirect 301/302</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="seo-redirect" aria-label="Favorit"><i class="bi bi-heart"></i></button>
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+    <script src="../category.js"></script>
+<script src="../core.js"></script>
+</body>
+</html>

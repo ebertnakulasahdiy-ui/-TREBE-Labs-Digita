@@ -1,0 +1,195 @@
+﻿<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Business Calculator — Kalkulator bisnis profesional untuk harga jual, margin, ROI, pajak, dan lainnya.">
+    <meta name="theme-color" content="#0B0B0B">
+    <title>Business Calculator — TREBE Labs Digita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="category.css">
+</head>
+<body>
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header"><span class="sidebar-brand">TREBE</span><button class="sidebar-close" id="sidebarClose" aria-label="Tutup menu"><i class="bi bi-x-lg"></i></button></div>
+        <nav class="sidebar-nav"><ul>
+            <li><a href="index.html" class="nav-item active" data-page="fitur"><span class="nav-icon nav-icon--accent"><i class="bi bi-grid-fill"></i></span><span>Fitur</span></a></li>
+            <li><a href="index.html" class="nav-item" data-page="beranda"><span class="nav-icon"><i class="bi bi-house-door-fill"></i></span><span>Beranda</span></a></li>
+            <li><a href="#" class="nav-item" data-page="profil"><span class="nav-icon"><i class="bi bi-person-fill"></i></span><span>Profil</span></a></li>
+            <li><a href="#" class="nav-item" data-page="pengaturan"><span class="nav-icon"><i class="bi bi-gear-fill"></i></span><span>Pengaturan</span></a></li>
+        </ul></nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="main-wrapper">
+        <header class="app-header">
+            <div class="header-left">
+                <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu"><i class="bi bi-list"></i></button>
+                <a href="index.html" class="header-logo"><span class="logo-icon"><i class="bi bi-cpu-fill"></i></span><span class="logo-text"><span class="logo-primary">TREBE</span><span class="logo-secondary">Labs Digita</span></span></a>
+            </div>
+            <div class="header-center"><div class="search-box"><i class="bi bi-search search-icon"></i><input type="search" id="toolSearch" class="search-input" placeholder="Cari kalkulator..." autocomplete="off"></div></div>
+            <div class="header-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle tema"><i class="bi bi-sun-fill theme-icon--light"></i><span class="toggle-track"><span class="toggle-thumb"></span></span><i class="bi bi-moon-fill theme-icon--dark"></i></button>
+                <button class="avatar-btn" aria-label="Profil"><div class="avatar"><i class="bi bi-person-fill"></i></div></button>
+            </div>
+        </header>
+
+        <main class="cat-content-area">
+            <nav class="breadcrumb-nav"><a href="index.html">Dashboard</a><span class="separator"><i class="bi bi-chevron-right"></i></span><span class="current">Business Calculator</span></nav>
+            <div class="page-header">
+                <div class="page-header-top"><div class="page-header-icon"><i class="bi bi-calculator-fill"></i></div><h1>Business Calculator</h1></div>
+                <p>Kalkulasi keuangan dan bisnis profesional untuk entrepreneur dan UMKM.</p>
+            </div>
+
+            <div class="toolbar">
+                <div class="toolbar-search"><i class="bi bi-search search-icon"></i><input type="search" id="toolSearch2" placeholder="Cari kalkulator..." autocomplete="off"></div>
+                <div class="filter-chips">
+                    <button class="filter-chip active" data-filter="all">Semua</button>
+                    <button class="filter-chip" data-filter="ready">Ready</button>
+                    <button class="filter-chip" data-filter="soon">Coming Soon</button>
+                    <button class="filter-chip" data-filter="favorite">⭐ Favorit</button>
+                </div>
+            </div>
+            <div class="tools-count" id="toolsCount"></div>
+            <div class="cat-empty-state" id="catEmptyState" hidden><i class="bi bi-search"></i><p>Kalkulator tidak ditemukan</p></div>
+
+            <div class="tool-grid" id="toolGrid">
+                <a href="#" class="tool-card" data-name="Harga Jual" data-tags="harga jual selling price" data-status="ready" data-tool-id="biz-harga-jual">
+                    <div class="tool-card-icon"><i class="bi bi-tag"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Harga Jual</h3><p class="tool-card-desc">Hitung harga jual produk yang ideal</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-harga-jual"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Margin" data-tags="margin keuntungan profit" data-status="ready" data-tool-id="biz-margin">
+                    <div class="tool-card-icon"><i class="bi bi-percent"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Margin</h3><p class="tool-card-desc">Hitung persentase margin keuntungan</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-margin"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Markup" data-tags="markup harga tambah" data-status="ready" data-tool-id="biz-markup">
+                    <div class="tool-card-icon"><i class="bi bi-graph-up-arrow"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Markup</h3><p class="tool-card-desc">Hitung persentase markup produk</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-markup"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Laba Rugi" data-tags="laba rugi profit loss" data-status="ready" data-tool-id="biz-laba-rugi">
+                    <div class="tool-card-icon"><i class="bi bi-arrow-left-right"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Laba &amp; Rugi</h3><p class="tool-card-desc">Hitung laba atau rugi bisnis</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-laba-rugi"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Break Even Point" data-tags="break even bep titik impas" data-status="ready" data-tool-id="biz-bep">
+                    <div class="tool-card-icon"><i class="bi bi-bullseye"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Break Even Point</h3><p class="tool-card-desc">Hitung titik impas bisnis Anda</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-bep"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="ROI" data-tags="roi return investment investasi" data-status="ready" data-tool-id="biz-roi">
+                    <div class="tool-card-icon"><i class="bi bi-graph-up"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">ROI</h3><p class="tool-card-desc">Hitung Return on Investment</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-roi"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="ROAS" data-tags="roas return ads iklan" data-status="ready" data-tool-id="biz-roas">
+                    <div class="tool-card-icon"><i class="bi bi-megaphone"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">ROAS</h3><p class="tool-card-desc">Hitung Return on Ad Spend</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-roas"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Modal" data-tags="modal capital investment" data-status="ready" data-tool-id="biz-modal">
+                    <div class="tool-card-icon"><i class="bi bi-wallet2"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Modal</h3><p class="tool-card-desc">Hitung kebutuhan modal usaha</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-modal"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Diskon" data-tags="diskon potongan harga discount" data-status="ready" data-tool-id="biz-diskon">
+                    <div class="tool-card-icon"><i class="bi bi-gift"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Diskon</h3><p class="tool-card-desc">Hitung harga setelah diskon</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-diskon"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Pajak PPN" data-tags="pajak ppn tax value added" data-status="ready" data-tool-id="biz-ppn">
+                    <div class="tool-card-icon"><i class="bi bi-receipt"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Pajak / PPN</h3><p class="tool-card-desc">Hitung PPN dan pajak penjualan</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-ppn"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Komisi" data-tags="komisi commission sales" data-status="ready" data-tool-id="biz-komisi">
+                    <div class="tool-card-icon"><i class="bi bi-cash-stack"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Komisi</h3><p class="tool-card-desc">Hitung komisi penjualan</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-komisi"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Omzet" data-tags="omzet pendapatan revenue" data-status="ready" data-tool-id="biz-omzet">
+                    <div class="tool-card-icon"><i class="bi bi-bar-chart-line"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Omzet</h3><p class="tool-card-desc">Kalkulasi omzet dan pendapatan</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-omzet"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Biaya Operasional" data-tags="biaya operasional operational cost" data-status="ready" data-tool-id="biz-opex">
+                    <div class="tool-card-icon"><i class="bi bi-clipboard-data"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Biaya Operasional</h3><p class="tool-card-desc">Hitung total biaya operasional bisnis</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-opex"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="HPP" data-tags="hpp harga pokok produksi cogs" data-status="ready" data-tool-id="biz-hpp">
+                    <div class="tool-card-icon"><i class="bi bi-box-seam"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Harga Pokok Produksi</h3><p class="tool-card-desc">Hitung HPP / Cost of Goods</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-hpp"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Gaji Karyawan" data-tags="gaji salary karyawan employee" data-status="ready" data-tool-id="biz-gaji">
+                    <div class="tool-card-icon"><i class="bi bi-people"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Gaji Karyawan</h3><p class="tool-card-desc">Hitung gaji bersih karyawan</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-gaji"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Simulasi Cicilan" data-tags="cicilan kredit installment loan" data-status="ready" data-tool-id="biz-cicilan">
+                    <div class="tool-card-icon"><i class="bi bi-calendar-check"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Simulasi Cicilan</h3><p class="tool-card-desc">Simulasikan cicilan kredit bulanan</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-cicilan"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Shopee Fee" data-tags="shopee fee marketplace biaya" data-status="ready" data-tool-id="biz-shopee">
+                    <div class="tool-card-icon"><i class="bi bi-shop"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Shopee Fee</h3><p class="tool-card-desc">Hitung biaya dan fee Shopee</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-shopee"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Tokopedia Fee" data-tags="tokopedia fee marketplace biaya" data-status="ready" data-tool-id="biz-tokped">
+                    <div class="tool-card-icon"><i class="bi bi-shop-window"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Tokopedia Fee</h3><p class="tool-card-desc">Hitung biaya dan fee Tokopedia</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-tokped"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="TikTok Shop Fee" data-tags="tiktok shop fee marketplace biaya" data-status="ready" data-tool-id="biz-tiktok">
+                    <div class="tool-card-icon"><i class="bi bi-tiktok"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">TikTok Shop Fee</h3><p class="tool-card-desc">Hitung biaya dan fee TikTok Shop</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-tiktok"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Lazada Fee" data-tags="lazada fee marketplace biaya" data-status="ready" data-tool-id="biz-lazada">
+                    <div class="tool-card-icon"><i class="bi bi-bag"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Lazada Fee</h3><p class="tool-card-desc">Hitung biaya dan fee Lazada</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-lazada"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Investasi" data-tags="investasi investment return" data-status="ready" data-tool-id="biz-investasi">
+                    <div class="tool-card-icon"><i class="bi bi-piggy-bank"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Investasi</h3><p class="tool-card-desc">Simulasikan return investasi</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-investasi"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Bunga" data-tags="bunga interest rate suku" data-status="ready" data-tool-id="biz-bunga">
+                    <div class="tool-card-icon"><i class="bi bi-bank"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Bunga</h3><p class="tool-card-desc">Hitung bunga simpanan dan pinjaman</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="biz-bunga"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Cash Flow" data-tags="cash flow arus kas keuangan" data-status="soon" data-tool-id="biz-cashflow">
+                    <div class="tool-card-icon"><i class="bi bi-arrow-down-up"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Cash Flow</h3><p class="tool-card-desc">Analisis arus kas masuk dan keluar</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="biz-cashflow"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Laporan Keuangan" data-tags="laporan keuangan financial report" data-status="soon" data-tool-id="biz-laporan">
+                    <div class="tool-card-icon"><i class="bi bi-journal-text"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Laporan Keuangan</h3><p class="tool-card-desc">Buat laporan keuangan sederhana</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="biz-laporan"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Currency Converter" data-tags="currency mata uang kurs convert" data-status="soon" data-tool-id="biz-currency">
+                    <div class="tool-card-icon"><i class="bi bi-currency-exchange"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Currency Converter</h3><p class="tool-card-desc">Konversi mata uang real-time</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="biz-currency"><i class="bi bi-heart"></i></button>
+                </a>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="category.js"></script>
+<script src="core.js"></script>
+</body>
+</html>

@@ -1,0 +1,407 @@
+/* ============================================
+   TREBE Labs Digita — category.css
+   Mobile-First Shared Category Page Styles
+   ============================================ */
+
+/* ============================================
+   BREADCRUMB
+   ============================================ */
+.breadcrumb-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 20px;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
+
+.breadcrumb-nav a {
+    color: var(--text-secondary);
+    transition: color var(--transition);
+}
+
+.breadcrumb-nav a:hover { color: var(--text-primary); }
+
+.breadcrumb-nav .separator {
+    color: var(--text-muted);
+    font-size: 0.65rem;
+}
+
+.breadcrumb-nav .current {
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+/* ============================================
+   PAGE HEADER
+   ============================================ */
+.page-header { margin-bottom: 24px; }
+
+.page-header-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 6px;
+    flex-wrap: wrap;
+}
+
+.page-header-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 12px;
+    font-size: 1.15rem;
+    color: var(--text-primary);
+}
+
+[data-theme="light"] .page-header-icon { background: rgba(0,0,0,0.05); }
+
+.page-header h1 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.page-header > p {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin: 0;
+    padding-left: 54px;
+    line-height: 1.5;
+}
+
+/* ============================================
+   TOOLBAR: SEARCH + FILTER CHIPS
+   ============================================ */
+.toolbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.toolbar-search {
+    position: relative;
+    flex: 1;
+    min-width: 180px;
+    max-width: 360px;
+}
+
+.toolbar-search .search-icon {
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    font-size: 0.82rem;
+    pointer-events: none;
+}
+
+.toolbar-search input {
+    width: 100%;
+    padding: 9px 13px 9px 38px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 50px;
+    color: var(--text-primary);
+    font-size: 0.8rem;
+    font-family: var(--font);
+    outline: none;
+    transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.toolbar-search input::placeholder { color: var(--text-muted); }
+
+.toolbar-search input:focus {
+    border-color: rgba(255,255,255,0.2);
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.04);
+}
+
+[data-theme="light"] .toolbar-search input:focus {
+    border-color: rgba(0,0,0,0.2);
+    box-shadow: 0 0 0 3px rgba(0,0,0,0.04);
+}
+
+/* Filter Chips */
+.filter-chips {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.filter-chip {
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.73rem;
+    font-weight: 500;
+    font-family: var(--font);
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all var(--transition);
+    white-space: nowrap;
+}
+
+.filter-chip:hover {
+    color: var(--text-primary);
+    border-color: rgba(255,255,255,0.2);
+}
+
+.filter-chip.active {
+    background: var(--text-primary);
+    color: var(--bg-primary);
+    border-color: var(--text-primary);
+}
+
+/* Tools Count */
+.tools-count {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+}
+
+.tools-count span {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+/* ============================================
+   TOOL CARD GRID
+   ============================================ */
+.tool-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 14px;
+}
+
+/* ============================================
+   TOOL CARD
+   ============================================ */
+.tool-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    cursor: pointer;
+    transition: all var(--transition);
+    position: relative;
+    overflow: hidden;
+    min-height: 76px;
+}
+
+.tool-card:hover {
+    border-color: rgba(255,255,255,0.12);
+    box-shadow: 0 4px 16px rgba(255,255,255,0.03);
+    transform: translateY(-1px);
+}
+
+[data-theme="light"] .tool-card:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.tool-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 10px;
+    font-size: 1rem;
+    color: var(--text-primary);
+    transition: background var(--transition);
+    margin-top: 1px;
+}
+
+[data-theme="light"] .tool-card-icon { background: rgba(0,0,0,0.05); }
+
+.tool-card:hover .tool-card-icon { background: rgba(255,255,255,0.1); }
+[data-theme="light"] .tool-card:hover .tool-card-icon { background: rgba(0,0,0,0.08); }
+
+.tool-card-info {
+    flex: 1;
+    min-width: 0;
+    padding-right: 48px; /* space for badge */
+}
+
+.tool-card-name {
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin-bottom: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.tool-card-desc {
+    font-size: 0.7rem;
+    color: var(--text-secondary);
+    margin: 0;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* ============================================
+   STATUS BADGE
+   ============================================ */
+.badge-status {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 0.58rem;
+    font-weight: 700;
+    padding: 3px 7px;
+    border-radius: 50px;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.badge-ready {
+    background: rgba(76,175,80,0.12);
+    color: #66BB6A;
+    border: 1px solid rgba(76,175,80,0.2);
+}
+
+.badge-soon {
+    background: rgba(255,183,77,0.1);
+    color: #FFB74D;
+    border: 1px solid rgba(255,183,77,0.18);
+}
+
+/* ============================================
+   FAVORITE BUTTON
+   ============================================ */
+.fav-btn {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: color var(--transition), transform var(--transition);
+    z-index: 2;
+    background: none;
+    border: none;
+    padding: 4px;
+    line-height: 1;
+}
+
+.fav-btn:hover { color: #E53935; transform: scale(1.15); }
+.fav-btn.active { color: #E53935; }
+
+/* ============================================
+   EMPTY STATE
+   ============================================ */
+.cat-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    color: var(--text-muted);
+    gap: 10px;
+}
+
+.cat-empty-state i { font-size: 2rem; }
+.cat-empty-state p { font-size: 0.85rem; }
+
+/* ============================================
+   CATEGORY PAGE CONTENT AREA
+   ============================================ */
+.cat-content-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 24px 28px;
+    min-height: calc(100vh - 60px);
+    overflow-x: hidden;
+}
+
+/* ============================================
+   RESPONSIVE: TABLET (≤ 1024px)
+   ============================================ */
+@media (max-width: 1024px) {
+    .tool-grid {
+        grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    }
+}
+
+/* ============================================
+   RESPONSIVE: MOBILE (≤ 768px)
+   ============================================ */
+@media (max-width: 768px) {
+    .cat-content-area {
+        padding: 16px;
+    }
+
+    .page-header h1 { font-size: 1.1rem; }
+
+    .page-header > p {
+        padding-left: 0;
+        font-size: 0.77rem;
+        margin-top: 4px;
+    }
+
+    .toolbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .toolbar-search {
+        max-width: 100%;
+    }
+
+    .filter-chips {
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding-bottom: 2px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .filter-chips::-webkit-scrollbar { display: none; }
+
+    .tool-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .tool-card {
+        padding: 14px;
+    }
+
+    .tool-card-info {
+        padding-right: 42px;
+    }
+}
+
+/* ============================================
+   RESPONSIVE: SMALL MOBILE (≤ 480px)
+   ============================================ */
+@media (max-width: 480px) {
+    .cat-content-area { padding: 12px; }
+    .page-header { margin-bottom: 16px; }
+    .page-header h1 { font-size: 1rem; }
+    .page-header-icon { width: 36px; height: 36px; min-width: 36px; font-size: 1rem; }
+    .filter-chip { padding: 5px 11px; font-size: 0.68rem; }
+
+    .tool-card-name { font-size: 0.78rem; }
+    .tool-card-desc { font-size: 0.67rem; }
+    .badge-status { font-size: 0.55rem; }
+}

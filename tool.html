@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TREBE Labs Digita — Tool Workspace">
+    <meta name="theme-color" content="#0B0B0B">
+    <title>Tool Workspace — TREBE Labs Digita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tool.css">
+</head>
+<body>
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <span class="sidebar-brand">TREBE</span>
+            <button class="sidebar-close" id="sidebarClose" aria-label="Tutup menu"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="index.html" class="nav-item"><span class="nav-icon nav-icon--accent"><i class="bi bi-grid-fill"></i></span><span>Fitur</span></a></li>
+                <li><a href="index.html" class="nav-item"><span class="nav-icon"><i class="bi bi-house-door-fill"></i></span><span>Beranda</span></a></li>
+                <li><a href="#" class="nav-item"><span class="nav-icon"><i class="bi bi-person-fill"></i></span><span>Profil</span></a></li>
+                <li><a href="#" class="nav-item"><span class="nav-icon"><i class="bi bi-gear-fill"></i></span><span>Pengaturan</span></a></li>
+            </ul>
+        </nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- MAIN -->
+    <div class="main-wrapper">
+        <header class="app-header">
+            <div class="header-left">
+                <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu"><i class="bi bi-list"></i></button>
+                <a href="index.html" class="header-logo">
+                    <span class="logo-icon"><i class="bi bi-cpu-fill"></i></span>
+                    <span class="logo-text"><span class="logo-primary">TREBE</span><span class="logo-secondary">Labs Digita</span></span>
+                </a>
+            </div>
+            <div class="header-center">
+                <div class="search-box">
+                    <i class="bi bi-search search-icon"></i>
+                    <input type="search" class="search-input" placeholder="Cari tools..." autocomplete="off">
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle tema">
+                    <i class="bi bi-sun-fill theme-icon--light"></i>
+                    <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                    <i class="bi bi-moon-fill theme-icon--dark"></i>
+                </button>
+                <button class="avatar-btn" aria-label="Profil"><div class="avatar"><i class="bi bi-person-fill"></i></div></button>
+            </div>
+        </header>
+
+        <main class="tool-content-area">
+            <!-- Breadcrumb -->
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb" id="toolBreadcrumb">
+                <a href="index.html">Dashboard</a>
+                <span class="separator"><i class="bi bi-chevron-right"></i></span>
+                <span class="current" id="toolBreadcrumbName">Tool</span>
+            </nav>
+
+            <!-- Tool Page Header -->
+            <div class="tool-page-header">
+                <button class="back-btn" id="backBtn" aria-label="Kembali">
+                    <i class="bi bi-arrow-left"></i>
+                </button>
+                <div class="tool-header-info">
+                    <div class="tool-header-top">
+                        <div class="tool-icon" id="toolIcon"><i class="bi bi-tools"></i></div>
+                        <h1 id="toolTitle">Memuat...</h1>
+                    </div>
+                    <p class="tool-desc" id="toolDesc">Harap tunggu sebentar.</p>
+                </div>
+            </div>
+
+            <!-- Workspace -->
+            <div class="workspace-container">
+                <!-- Dynamic workspace area -->
+                <div id="workspaceArea"></div>
+
+                <!-- Progress Area -->
+                <div id="progressArea" hidden>
+                    <p class="progress-label" id="progressStatus">Memproses file Anda...</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar progress-bar-striped progress-bar-animated"
+                             id="progressBar" role="progressbar"
+                             style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                        </div>
+                    </div>
+                    <p style="font-size: 0.75rem; color: var(--text-muted);">Jangan tutup tab ini selama proses berjalan.</p>
+                </div>
+
+                <!-- Result Area -->
+                <div id="resultArea" class="result-area" hidden>
+                    <div class="result-icon"><i class="bi bi-check-circle-fill"></i></div>
+                    <h4 class="result-title">Proses Selesai!</h4>
+                    <p class="result-desc">File Anda siap untuk diunduh.</p>
+                    <div id="resultContent"></div>
+                    <div class="d-flex gap-2 justify-content-center flex-wrap mt-3">
+                        <button class="btn btn-primary" id="downloadBtn"><i class="bi bi-download me-1"></i>Download Hasil</button>
+                        <button class="btn btn-outline-secondary" id="resetBtn"><i class="bi bi-arrow-counterclockwise me-1"></i>Mulai Baru</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+    <script src="tool.js"></script>
+<script src="core.js"></script>
+</body>
+</html>

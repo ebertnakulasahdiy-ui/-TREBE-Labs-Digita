@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TREBE Labs Digita — Platform digital multifungsi terbaik dengan ratusan tools canggih, AI Assistant, Kalkulator Bisnis, dan Konverter Media.">
+    <meta name="keywords" content="TREBE Labs, digital tools, AI assistant, pdf converter, business calculator, qr generator, web tools">
+    <meta name="author" content="TREBE Labs">
+    <meta name="theme-color" content="#0B0B0B">
+    <meta property="og:title" content="TREBE Labs Digita — Super App Digital">
+    <meta property="og:description" content="Platform digital multifungsi dengan ratusan tools produktivitas dan AI Assistant canggih.">
+    <meta property="og:type" content="website">
+    <title>TREBE Labs Digita — Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <span class="sidebar-brand">TREBE</span>
+            <button class="sidebar-close" id="sidebarClose" aria-label="Tutup menu"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="index.html" class="nav-item active"><span class="nav-icon nav-icon--accent"><i class="bi bi-grid-fill"></i></span><span>Fitur</span></a></li>
+                <li><a href="index.html" class="nav-item"><span class="nav-icon"><i class="bi bi-house-door-fill"></i></span><span>Beranda</span></a></li>
+                <li><a href="#" class="nav-item"><span class="nav-icon"><i class="bi bi-person-fill"></i></span><span>Profil</span></a></li>
+                <li><a href="#" class="nav-item"><span class="nav-icon"><i class="bi bi-gear-fill"></i></span><span>Pengaturan</span></a></li>
+            </ul>
+        </nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="app-header">
+            <div class="header-left">
+                <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu"><i class="bi bi-list"></i></button>
+                <a href="index.html" class="header-logo">
+                    <span class="logo-icon"><i class="bi bi-cpu-fill"></i></span>
+                    <span class="logo-text">
+                        <span class="logo-primary">TREBE</span>
+                        <span class="logo-secondary">Labs Digita</span>
+                    </span>
+                </a>
+            </div>
+            <div class="header-center">
+                <div class="search-box">
+                    <i class="bi bi-search search-icon"></i>
+                    <input type="search" id="searchInput" class="search-input" placeholder="Cari kategori... (Ctrl+K)" autocomplete="off" aria-label="Cari kategori">
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle tema">
+                    <i class="bi bi-sun-fill theme-icon--light"></i>
+                    <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                    <i class="bi bi-moon-fill theme-icon--dark"></i>
+                </button>
+                <button class="avatar-btn" aria-label="Profil">
+                    <div class="avatar"><i class="bi bi-person-fill"></i></div>
+                </button>
+            </div>
+        </header>
+
+        <!-- CONTENT -->
+        <main class="content-area">
+            <!-- LEFT: Category Cards -->
+            <div class="content-body">
+                <div class="empty-state" id="emptyState" hidden>
+                    <i class="bi bi-search"></i>
+                    <p>Kategori tidak ditemukan</p>
+                </div>
+                <div class="card-grid" id="cardGrid">
+                    <a href="document.html" class="category-card" data-category="konverter dokumen pdf word excel">
+                        <div class="card-icon"><i class="bi bi-file-earmark-text-fill"></i></div>
+                        <div class="card-info">
+                            <h3 class="card-title">Konverter Dokumen</h3>
+                            <p class="card-desc">Konversi format dokumen dengan cepat dan mudah</p>
+                        </div>
+                    </a>
+                    <a href="image.html" class="category-card" data-category="konverter gambar image resize crop">
+                        <div class="card-icon"><i class="bi bi-image-fill"></i></div>
+                        <div class="card-info">
+                            <h3 class="card-title">Konverter Gambar</h3>
+                            <p class="card-desc">Ubah format, ukuran, dan kualitas gambar</p>
+                        </div>
+                    </a>
+                    <a href="media.html" class="category-card" data-category="audio video media konversi">
+                        <div class="card-icon"><i class="bi bi-camera-video-fill"></i></div>
+                        <div class="card-info">
+                            <h3 class="card-title">Audio &amp; Video</h3>
+                            <p class="card-desc">Tools untuk konversi dan edit media</p>
+                        </div>
+                    </a>
+                    <a href="qr.html" class="category-card" data-category="qr barcode generator scan">
+                        <div class="card-icon"><i class="bi bi-qr-code"></i></div>
+                        <div class="card-info">
+                            <h3 class="card-title">QR &amp; Barcode</h3>
+                            <p class="card-desc">Buat dan scan QR code serta barcode</p>
+                        </div>
+                    </a>
+                    <a href="business.html" class="category-card" data-category="business calculator kalkulator keuangan bisnis">
+                        <div class="card-icon"><i class="bi bi-calculator-fill"></i></div>
+                        <div class="card-info">
+                            <h3 class="card-title">Business Calculator</h3>
+                            <p class="card-desc">Kalkulasi keuangan dan bisnis profesional</p>
+                        </div>
+                    </a>
+                    <a href="code-library.html" class="category-card" data-category="html css js javascript library snippet developer">
+                        <div class="card-icon"><i class="bi bi-code-slash"></i></div>
+                        <div class="card-info">
+                            <h3 class="card-title">HTML CSS JS Library</h3>
+                            <p class="card-desc">Koleksi snippet dan referensi web developer</p>
+                        </div>
+                    </a>
+                    <a href="seo/seo-dashboard.html" class="category-card" data-category="seo search engine optimization meta tag">
+                        <div class="card-icon"><i class="bi bi-bar-chart-line-fill"></i></div>
+                        <div class="card-info">
+                            <h3 class="card-title">SEO Tools</h3>
+                            <p class="card-desc">Optimasi performa dan visibilitas mesin pencari</p>
+                        </div>
+                    </a>
+                    <a href="ai.html" class="category-card" data-category="ai artificial intelligence asisten chat writer">
+                        <div class="card-icon"><i class="bi bi-cpu-fill"></i></div>
+                        <div class="card-info">
+                            <h3 class="card-title">AI TREBE</h3>
+                            <p class="card-desc">Asisten AI cerdas untuk semua kebutuhan Anda</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- RIGHT: AI Quick Access -->
+            <aside class="right-panel">
+                <a href="ai.html" class="ai-card">
+                    <div class="ai-card-icon"><i class="bi bi-cpu"></i></div>
+                    <h4 class="ai-card-title">AI TREBE</h4>
+                    <p class="ai-card-subtitle">Mulai percakapan AI</p>
+                </a>
+            </aside>
+        </main>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+<script src="core.js"></script>
+</body>
+</html>

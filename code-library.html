@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML CSS JS Library — Koleksi ribuan snippet, komponen, dan template untuk Web Developer.">
+    <meta name="theme-color" content="#0B0B0B">
+    <title>HTML CSS JS Library — TREBE Labs Digita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="category.css">
+</head>
+<body>
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header"><span class="sidebar-brand">TREBE</span><button class="sidebar-close" id="sidebarClose" aria-label="Tutup menu"><i class="bi bi-x-lg"></i></button></div>
+        <nav class="sidebar-nav"><ul>
+            <li><a href="index.html" class="nav-item active" data-page="fitur"><span class="nav-icon nav-icon--accent"><i class="bi bi-grid-fill"></i></span><span>Fitur</span></a></li>
+            <li><a href="index.html" class="nav-item" data-page="beranda"><span class="nav-icon"><i class="bi bi-house-door-fill"></i></span><span>Beranda</span></a></li>
+            <li><a href="#" class="nav-item" data-page="profil"><span class="nav-icon"><i class="bi bi-person-fill"></i></span><span>Profil</span></a></li>
+            <li><a href="#" class="nav-item" data-page="pengaturan"><span class="nav-icon"><i class="bi bi-gear-fill"></i></span><span>Pengaturan</span></a></li>
+        </ul></nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="main-wrapper">
+        <header class="app-header">
+            <div class="header-left">
+                <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu"><i class="bi bi-list"></i></button>
+                <a href="index.html" class="header-logo"><span class="logo-icon"><i class="bi bi-cpu-fill"></i></span><span class="logo-text"><span class="logo-primary">TREBE</span><span class="logo-secondary">Labs Digita</span></span></a>
+            </div>
+            <div class="header-center"><div class="search-box"><i class="bi bi-search search-icon"></i><input type="search" id="toolSearch" class="search-input" placeholder="Cari snippet & komponen..." autocomplete="off"></div></div>
+            <div class="header-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle tema"><i class="bi bi-sun-fill theme-icon--light"></i><span class="toggle-track"><span class="toggle-thumb"></span></span><i class="bi bi-moon-fill theme-icon--dark"></i></button>
+                <button class="avatar-btn" aria-label="Profil"><div class="avatar"><i class="bi bi-person-fill"></i></div></button>
+            </div>
+        </header>
+
+        <main class="cat-content-area">
+            <nav class="breadcrumb-nav"><a href="index.html">Dashboard</a><span class="separator"><i class="bi bi-chevron-right"></i></span><span class="current">HTML CSS JS Library</span></nav>
+            <div class="page-header">
+                <div class="page-header-top"><div class="page-header-icon"><i class="bi bi-code-slash"></i></div><h1>HTML CSS JS Library</h1></div>
+                <p>Koleksi ribuan snippet, komponen UI, dan template untuk mempercepat web development.</p>
+            </div>
+
+            <div class="toolbar">
+                <div class="toolbar-search"><i class="bi bi-search search-icon"></i><input type="search" id="toolSearch2" placeholder="Cari library..." autocomplete="off"></div>
+                <div class="filter-chips">
+                    <button class="filter-chip active" data-filter="all">Semua</button>
+                    <button class="filter-chip" data-filter="ready">Ready</button>
+                    <button class="filter-chip" data-filter="soon">Coming Soon</button>
+                    <button class="filter-chip" data-filter="favorite">⭐ Favorit</button>
+                </div>
+            </div>
+            <div class="tools-count" id="toolsCount"></div>
+            <div class="cat-empty-state" id="catEmptyState" hidden><i class="bi bi-search"></i><p>Library tidak ditemukan</p></div>
+
+            <div class="tool-grid" id="toolGrid">
+                <a href="#" class="tool-card" data-name="Buttons Components" data-tags="buttons tombol ui component css" data-status="ready" data-tool-id="lib-buttons">
+                    <div class="tool-card-icon"><i class="bi bi-menu-button"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Buttons</h3><p class="tool-card-desc">Koleksi desain tombol interaktif</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-buttons"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Cards Components" data-tags="cards ui component css" data-status="ready" data-tool-id="lib-cards">
+                    <div class="tool-card-icon"><i class="bi bi-card-heading"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Cards</h3><p class="tool-card-desc">Beragam desain card modern</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-cards"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Navbar & Header" data-tags="navbar header menu navigasi ui" data-status="ready" data-tool-id="lib-navbar">
+                    <div class="tool-card-icon"><i class="bi bi-layout-text-window"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Navbar</h3><p class="tool-card-desc">Komponen menu navigasi responsif</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-navbar"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Hero Sections" data-tags="hero banner header section" data-status="ready" data-tool-id="lib-hero">
+                    <div class="tool-card-icon"><i class="bi bi-image-alt"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Hero Sections</h3><p class="tool-card-desc">Layout hero banner untuk landing page</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-hero"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Footers" data-tags="footer bottom section ui" data-status="ready" data-tool-id="lib-footer">
+                    <div class="tool-card-icon"><i class="bi bi-layout-sidebar-inset"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Footers</h3><p class="tool-card-desc">Desain bagian bawah website</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-footer"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Accordion" data-tags="accordion collapse faq list" data-status="ready" data-tool-id="lib-accordion">
+                    <div class="tool-card-icon"><i class="bi bi-list-nested"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Accordion</h3><p class="tool-card-desc">List yang bisa dibuka tutup</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-accordion"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Modal & Popup" data-tags="modal popup dialog window" data-status="ready" data-tool-id="lib-modal">
+                    <div class="tool-card-icon"><i class="bi bi-window"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Modal</h3><p class="tool-card-desc">Komponen dialog dan popup</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-modal"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Alerts & Notifications" data-tags="alert notification peringatan toast" data-status="ready" data-tool-id="lib-alert">
+                    <div class="tool-card-icon"><i class="bi bi-exclamation-triangle"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Alerts</h3><p class="tool-card-desc">Desain kotak notifikasi</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-alert"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Toast Messages" data-tags="toast snackbar notification" data-status="ready" data-tool-id="lib-toast">
+                    <div class="tool-card-icon"><i class="bi bi-app"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Toast</h3><p class="tool-card-desc">Notifikasi mengambang (snackbar)</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-toast"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Timeline" data-tags="timeline history waktu alur" data-status="ready" data-tool-id="lib-timeline">
+                    <div class="tool-card-icon"><i class="bi bi-clock-history"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Timeline</h3><p class="tool-card-desc">Komponen alur waktu / proses</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-timeline"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Pricing Tables" data-tags="pricing harga tabel paket" data-status="ready" data-tool-id="lib-pricing">
+                    <div class="tool-card-icon"><i class="bi bi-currency-dollar"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Pricing</h3><p class="tool-card-desc">Tabel daftar harga dan paket</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-pricing"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Forms & Inputs" data-tags="form input field formulir" data-status="ready" data-tool-id="lib-forms">
+                    <div class="tool-card-icon"><i class="bi bi-ui-radios"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Forms</h3><p class="tool-card-desc">Elemen form dan input yang styling</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-forms"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Login & Register" data-tags="login register auth form masuk" data-status="ready" data-tool-id="lib-auth">
+                    <div class="tool-card-icon"><i class="bi bi-box-arrow-in-right"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Login / Register</h3><p class="tool-card-desc">Template halaman otentikasi</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-auth"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Dashboard Templates" data-tags="dashboard admin template layout" data-status="soon" data-tool-id="lib-dashboard">
+                    <div class="tool-card-icon"><i class="bi bi-speedometer2"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Dashboard</h3><p class="tool-card-desc">Layout dan template panel admin</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="lib-dashboard"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="CSS Loaders" data-tags="loader spinner loading css animasi" data-status="ready" data-tool-id="lib-loader">
+                    <div class="tool-card-icon"><i class="bi bi-arrow-repeat"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Loaders</h3><p class="tool-card-desc">Animasi loading murni CSS</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-loader"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Hover Effects" data-tags="hover effect animasi css" data-status="ready" data-tool-id="lib-hover">
+                    <div class="tool-card-icon"><i class="bi bi-cursor"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Hover Effects</h3><p class="tool-card-desc">Efek animasi saat elemen disorot</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-hover"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Glassmorphism" data-tags="glassmorphism glass kaca blur css" data-status="ready" data-tool-id="lib-glass">
+                    <div class="tool-card-icon"><i class="bi bi-droplet"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Glassmorphism</h3><p class="tool-card-desc">Generator efek kaca transparan blur</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-glass"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Neumorphism" data-tags="neumorphism soft ui shadow css" data-status="ready" data-tool-id="lib-neumorph">
+                    <div class="tool-card-icon"><i class="bi bi-layers"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Neumorphism</h3><p class="tool-card-desc">Generator efek shadow soft UI</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-neumorph"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Gradient Generator" data-tags="gradient warna css bg" data-status="ready" data-tool-id="lib-gradient">
+                    <div class="tool-card-icon"><i class="bi bi-palette"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Gradient Generator</h3><p class="tool-card-desc">Buat background gradien CSS yang indah</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="lib-gradient"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="SVG Backgrounds" data-tags="svg background pattern pattern" data-status="soon" data-tool-id="lib-svg-bg">
+                    <div class="tool-card-icon"><i class="bi bi-vector-pen"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">SVG Backgrounds</h3><p class="tool-card-desc">Pola dan latar belakang berbasis SVG</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="lib-svg-bg"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Landing Page Templates" data-tags="landing page template web" data-status="soon" data-tool-id="lib-landing">
+                    <div class="tool-card-icon"><i class="bi bi-layout-sidebar"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Landing Page</h3><p class="tool-card-desc">Template lengkap untuk halaman depan</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="lib-landing"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Portfolio Templates" data-tags="portfolio cv resume template web" data-status="soon" data-tool-id="lib-portfolio">
+                    <div class="tool-card-icon"><i class="bi bi-person-workspace"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Portfolio</h3><p class="tool-card-desc">Template website portofolio pribadi</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="lib-portfolio"><i class="bi bi-heart"></i></button>
+                </a>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="category.js"></script>
+<script src="core.js"></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="QR & Barcode — Generate dan scan QR Code, barcode untuk berbagai kebutuhan.">
+    <meta name="theme-color" content="#0B0B0B">
+    <title>QR &amp; Barcode — TREBE Labs Digita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="category.css">
+</head>
+<body>
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header"><span class="sidebar-brand">TREBE</span><button class="sidebar-close" id="sidebarClose" aria-label="Tutup menu"><i class="bi bi-x-lg"></i></button></div>
+        <nav class="sidebar-nav"><ul>
+            <li><a href="index.html" class="nav-item active" data-page="fitur"><span class="nav-icon nav-icon--accent"><i class="bi bi-grid-fill"></i></span><span>Fitur</span></a></li>
+            <li><a href="index.html" class="nav-item" data-page="beranda"><span class="nav-icon"><i class="bi bi-house-door-fill"></i></span><span>Beranda</span></a></li>
+            <li><a href="#" class="nav-item" data-page="profil"><span class="nav-icon"><i class="bi bi-person-fill"></i></span><span>Profil</span></a></li>
+            <li><a href="#" class="nav-item" data-page="pengaturan"><span class="nav-icon"><i class="bi bi-gear-fill"></i></span><span>Pengaturan</span></a></li>
+        </ul></nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="main-wrapper">
+        <header class="app-header">
+            <div class="header-left">
+                <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu"><i class="bi bi-list"></i></button>
+                <a href="index.html" class="header-logo"><span class="logo-icon"><i class="bi bi-cpu-fill"></i></span><span class="logo-text"><span class="logo-primary">TREBE</span><span class="logo-secondary">Labs Digita</span></span></a>
+            </div>
+            <div class="header-center"><div class="search-box"><i class="bi bi-search search-icon"></i><input type="search" id="toolSearch" class="search-input" placeholder="Cari tools QR..." autocomplete="off"></div></div>
+            <div class="header-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle tema"><i class="bi bi-sun-fill theme-icon--light"></i><span class="toggle-track"><span class="toggle-thumb"></span></span><i class="bi bi-moon-fill theme-icon--dark"></i></button>
+                <button class="avatar-btn" aria-label="Profil"><div class="avatar"><i class="bi bi-person-fill"></i></div></button>
+            </div>
+        </header>
+
+        <main class="cat-content-area">
+            <nav class="breadcrumb-nav"><a href="index.html">Dashboard</a><span class="separator"><i class="bi bi-chevron-right"></i></span><span class="current">QR &amp; Barcode</span></nav>
+            <div class="page-header">
+                <div class="page-header-top"><div class="page-header-icon"><i class="bi bi-qr-code"></i></div><h1>QR &amp; Barcode</h1></div>
+                <p>Generate dan scan QR Code serta barcode untuk berbagai kebutuhan.</p>
+            </div>
+
+            <div class="toolbar">
+                <div class="toolbar-search"><i class="bi bi-search search-icon"></i><input type="search" id="toolSearch2" placeholder="Cari tools..." autocomplete="off"></div>
+                <div class="filter-chips">
+                    <button class="filter-chip active" data-filter="all">Semua</button>
+                    <button class="filter-chip" data-filter="ready">Ready</button>
+                    <button class="filter-chip" data-filter="soon">Coming Soon</button>
+                    <button class="filter-chip" data-filter="favorite">⭐ Favorit</button>
+                </div>
+            </div>
+            <div class="tools-count" id="toolsCount"></div>
+            <div class="cat-empty-state" id="catEmptyState" hidden><i class="bi bi-search"></i><p>Tools tidak ditemukan</p></div>
+
+            <div class="tool-grid" id="toolGrid">
+                <a href="#" class="tool-card" data-name="Text QR" data-tags="text teks qr code" data-status="ready" data-tool-id="qr-text">
+                    <div class="tool-card-icon"><i class="bi bi-type"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Text → QR</h3><p class="tool-card-desc">Buat QR code dari teks apapun</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-text"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="URL QR" data-tags="url link website qr" data-status="ready" data-tool-id="qr-url">
+                    <div class="tool-card-icon"><i class="bi bi-link-45deg"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">URL → QR</h3><p class="tool-card-desc">Buat QR code dari link website</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-url"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="WhatsApp QR" data-tags="whatsapp wa chat qr" data-status="ready" data-tool-id="qr-wa">
+                    <div class="tool-card-icon"><i class="bi bi-whatsapp"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">WhatsApp → QR</h3><p class="tool-card-desc">Buat QR code untuk chat WhatsApp</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-wa"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="WiFi QR" data-tags="wifi wireless network qr" data-status="ready" data-tool-id="qr-wifi">
+                    <div class="tool-card-icon"><i class="bi bi-wifi"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">WiFi → QR</h3><p class="tool-card-desc">Buat QR code untuk koneksi WiFi</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-wifi"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Email QR" data-tags="email surat qr" data-status="ready" data-tool-id="qr-email">
+                    <div class="tool-card-icon"><i class="bi bi-envelope"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Email → QR</h3><p class="tool-card-desc">Buat QR code untuk kirim email</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-email"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="SMS QR" data-tags="sms pesan singkat qr" data-status="ready" data-tool-id="qr-sms">
+                    <div class="tool-card-icon"><i class="bi bi-chat-dots"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">SMS → QR</h3><p class="tool-card-desc">Buat QR code untuk kirim SMS</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-sms"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Phone QR" data-tags="phone telepon panggilan qr" data-status="ready" data-tool-id="qr-phone">
+                    <div class="tool-card-icon"><i class="bi bi-telephone"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Phone → QR</h3><p class="tool-card-desc">Buat QR code untuk panggilan telepon</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-phone"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Contact QR" data-tags="contact kontak vcard qr" data-status="ready" data-tool-id="qr-contact">
+                    <div class="tool-card-icon"><i class="bi bi-person-vcard"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Contact → QR</h3><p class="tool-card-desc">Buat QR code vCard kontak</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-contact"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Location QR" data-tags="location lokasi gps maps qr" data-status="ready" data-tool-id="qr-location">
+                    <div class="tool-card-icon"><i class="bi bi-geo-alt"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Location → QR</h3><p class="tool-card-desc">Buat QR code koordinat lokasi</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-location"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Google Maps QR" data-tags="google maps peta qr" data-status="ready" data-tool-id="qr-gmaps">
+                    <div class="tool-card-icon"><i class="bi bi-pin-map"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Google Maps → QR</h3><p class="tool-card-desc">Buat QR code dari link Google Maps</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-gmaps"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Instagram QR" data-tags="instagram ig sosmed qr" data-status="ready" data-tool-id="qr-ig">
+                    <div class="tool-card-icon"><i class="bi bi-instagram"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Instagram → QR</h3><p class="tool-card-desc">Buat QR code profil Instagram</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-ig"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Facebook QR" data-tags="facebook fb sosmed qr" data-status="ready" data-tool-id="qr-fb">
+                    <div class="tool-card-icon"><i class="bi bi-facebook"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Facebook → QR</h3><p class="tool-card-desc">Buat QR code halaman Facebook</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-fb"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="TikTok QR" data-tags="tiktok tt sosmed qr" data-status="ready" data-tool-id="qr-tiktok">
+                    <div class="tool-card-icon"><i class="bi bi-tiktok"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">TikTok → QR</h3><p class="tool-card-desc">Buat QR code profil TikTok</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-tiktok"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="YouTube QR" data-tags="youtube yt video sosmed qr" data-status="ready" data-tool-id="qr-yt">
+                    <div class="tool-card-icon"><i class="bi bi-youtube"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">YouTube → QR</h3><p class="tool-card-desc">Buat QR code channel/video YouTube</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-yt"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="PDF QR" data-tags="pdf dokumen file qr" data-status="soon" data-tool-id="qr-pdf">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-pdf"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">PDF → QR</h3><p class="tool-card-desc">Buat QR code untuk file PDF</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="qr-pdf"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Image QR" data-tags="image gambar foto qr" data-status="soon" data-tool-id="qr-image">
+                    <div class="tool-card-icon"><i class="bi bi-image"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Image → QR</h3><p class="tool-card-desc">Buat QR code untuk gambar</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="qr-image"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Barcode Generator" data-tags="barcode generate buat" data-status="ready" data-tool-id="qr-barcode-gen">
+                    <div class="tool-card-icon"><i class="bi bi-upc-scan"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Barcode Generator</h3><p class="tool-card-desc">Generate barcode EAN, UPC, Code128</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-barcode-gen"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Barcode Reader" data-tags="barcode reader scan baca" data-status="ready" data-tool-id="qr-barcode-read">
+                    <div class="tool-card-icon"><i class="bi bi-upc"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Barcode Reader</h3><p class="tool-card-desc">Scan dan baca kode barcode</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-barcode-read"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="QR Scanner" data-tags="qr scanner scan kamera" data-status="ready" data-tool-id="qr-scanner">
+                    <div class="tool-card-icon"><i class="bi bi-qr-code-scan"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">QR Scanner</h3><p class="tool-card-desc">Scan QR code dari kamera</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-scanner"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="QR Decoder" data-tags="qr decoder baca gambar" data-status="ready" data-tool-id="qr-decoder">
+                    <div class="tool-card-icon"><i class="bi bi-search"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">QR Decoder</h3><p class="tool-card-desc">Decode QR dari file gambar</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-decoder"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="QR Custom Color" data-tags="qr color warna kustom" data-status="ready" data-tool-id="qr-color">
+                    <div class="tool-card-icon"><i class="bi bi-palette"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">QR Custom Color</h3><p class="tool-card-desc">Buat QR code dengan warna kustom</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-color"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="QR Logo" data-tags="qr logo brand embed" data-status="ready" data-tool-id="qr-logo">
+                    <div class="tool-card-icon"><i class="bi bi-patch-check"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">QR + Logo</h3><p class="tool-card-desc">Embed logo ke dalam QR code</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="qr-logo"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="QR Bulk Generator" data-tags="qr bulk batch massal" data-status="soon" data-tool-id="qr-bulk">
+                    <div class="tool-card-icon"><i class="bi bi-collection"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">QR Bulk Generator</h3><p class="tool-card-desc">Generate banyak QR code sekaligus</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="qr-bulk"><i class="bi bi-heart"></i></button>
+                </a>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="category.js"></script>
+<script src="core.js"></script>
+</body>
+</html>

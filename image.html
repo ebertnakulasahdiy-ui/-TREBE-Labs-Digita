@@ -1,0 +1,186 @@
+﻿<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Konverter Gambar — Ubah format, resize, crop, compress, dan edit gambar online.">
+    <meta name="theme-color" content="#0B0B0B">
+    <title>Konverter Gambar — TREBE Labs Digita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="category.css">
+</head>
+<body>
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header"><span class="sidebar-brand">TREBE</span><button class="sidebar-close" id="sidebarClose" aria-label="Tutup menu"><i class="bi bi-x-lg"></i></button></div>
+        <nav class="sidebar-nav"><ul>
+            <li><a href="index.html" class="nav-item active" data-page="fitur"><span class="nav-icon nav-icon--accent"><i class="bi bi-grid-fill"></i></span><span>Fitur</span></a></li>
+            <li><a href="index.html" class="nav-item" data-page="beranda"><span class="nav-icon"><i class="bi bi-house-door-fill"></i></span><span>Beranda</span></a></li>
+            <li><a href="#" class="nav-item" data-page="profil"><span class="nav-icon"><i class="bi bi-person-fill"></i></span><span>Profil</span></a></li>
+            <li><a href="#" class="nav-item" data-page="pengaturan"><span class="nav-icon"><i class="bi bi-gear-fill"></i></span><span>Pengaturan</span></a></li>
+        </ul></nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="main-wrapper">
+        <!-- HEADER -->
+        <header class="app-header">
+            <div class="header-left">
+                <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu"><i class="bi bi-list"></i></button>
+                <a href="index.html" class="header-logo"><span class="logo-icon"><i class="bi bi-cpu-fill"></i></span><span class="logo-text"><span class="logo-primary">TREBE</span><span class="logo-secondary">Labs Digita</span></span></a>
+            </div>
+            <div class="header-center"><div class="search-box"><i class="bi bi-search search-icon"></i><input type="search" id="toolSearch" class="search-input" placeholder="Cari tools gambar..." autocomplete="off"></div></div>
+            <div class="header-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle tema"><i class="bi bi-sun-fill theme-icon--light"></i><span class="toggle-track"><span class="toggle-thumb"></span></span><i class="bi bi-moon-fill theme-icon--dark"></i></button>
+                <button class="avatar-btn" aria-label="Profil"><div class="avatar"><i class="bi bi-person-fill"></i></div></button>
+            </div>
+        </header>
+
+        <main class="cat-content-area">
+            <nav class="breadcrumb-nav"><a href="index.html">Dashboard</a><span class="separator"><i class="bi bi-chevron-right"></i></span><span class="current">Konverter Gambar</span></nav>
+            <div class="page-header">
+                <div class="page-header-top"><div class="page-header-icon"><i class="bi bi-image-fill"></i></div><h1>Konverter Gambar</h1></div>
+                <p>Ubah format, resize, crop, compress, dan edit gambar secara online.</p>
+            </div>
+
+            <div class="toolbar">
+                <div class="toolbar-search"><i class="bi bi-search search-icon"></i><input type="search" id="toolSearch2" placeholder="Cari tools..." autocomplete="off"></div>
+                <div class="filter-chips">
+                    <button class="filter-chip active" data-filter="all">Semua</button>
+                    <button class="filter-chip" data-filter="ready">Ready</button>
+                    <button class="filter-chip" data-filter="soon">Coming Soon</button>
+                    <button class="filter-chip" data-filter="favorite">⭐ Favorit</button>
+                </div>
+            </div>
+            <div class="tools-count" id="toolsCount"></div>
+            <div class="cat-empty-state" id="catEmptyState" hidden><i class="bi bi-search"></i><p>Tools tidak ditemukan</p></div>
+
+            <div class="tool-grid" id="toolGrid">
+                <a href="#" class="tool-card" data-name="JPG to PNG" data-tags="jpg png convert" data-status="ready" data-tool-id="img-jpg-png">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-image"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">JPG ↔ PNG</h3><p class="tool-card-desc">Konversi antara format JPG dan PNG</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-jpg-png"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="WEBP to JPG" data-tags="webp jpg convert" data-status="ready" data-tool-id="img-webp-jpg">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-image"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">WEBP ↔ JPG</h3><p class="tool-card-desc">Konversi antara WEBP dan JPG</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-webp-jpg"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="WEBP to PNG" data-tags="webp png convert" data-status="ready" data-tool-id="img-webp-png">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-image"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">WEBP ↔ PNG</h3><p class="tool-card-desc">Konversi antara WEBP dan PNG</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-webp-png"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="AVIF to JPG" data-tags="avif jpg convert" data-status="ready" data-tool-id="img-avif-jpg">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-image"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">AVIF ↔ JPG</h3><p class="tool-card-desc">Konversi antara AVIF dan JPG</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-avif-jpg"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="HEIC to JPG" data-tags="heic jpg convert apple" data-status="ready" data-tool-id="img-heic-jpg">
+                    <div class="tool-card-icon"><i class="bi bi-phone"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">HEIC → JPG</h3><p class="tool-card-desc">Konversi foto Apple HEIC ke JPG</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-heic-jpg"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="SVG to PNG" data-tags="svg png convert vector" data-status="ready" data-tool-id="img-svg-png">
+                    <div class="tool-card-icon"><i class="bi bi-filetype-svg"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">SVG → PNG</h3><p class="tool-card-desc">Konversi vektor SVG ke raster PNG</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-svg-png"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="SVG to JPG" data-tags="svg jpg convert vector" data-status="ready" data-tool-id="img-svg-jpg">
+                    <div class="tool-card-icon"><i class="bi bi-filetype-svg"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">SVG → JPG</h3><p class="tool-card-desc">Konversi vektor SVG ke raster JPG</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-svg-jpg"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="ICO Generator" data-tags="ico favicon generate icon" data-status="ready" data-tool-id="img-ico-gen">
+                    <div class="tool-card-icon"><i class="bi bi-app-indicator"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">ICO Generator</h3><p class="tool-card-desc">Buat favicon ICO dari gambar</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-ico-gen"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Resize Image" data-tags="resize ubah ukuran dimensi" data-status="ready" data-tool-id="img-resize">
+                    <div class="tool-card-icon"><i class="bi bi-aspect-ratio"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Resize Image</h3><p class="tool-card-desc">Ubah ukuran dimensi gambar</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-resize"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Crop Image" data-tags="crop potong gambar" data-status="ready" data-tool-id="img-crop">
+                    <div class="tool-card-icon"><i class="bi bi-crop"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Crop Image</h3><p class="tool-card-desc">Potong dan sesuaikan area gambar</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-crop"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Compress Image" data-tags="compress kompres reduce size" data-status="ready" data-tool-id="img-compress">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-zip"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Compress Image</h3><p class="tool-card-desc">Perkecil ukuran gambar tanpa kehilangan kualitas</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-compress"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Rotate Image" data-tags="rotate putar gambar" data-status="ready" data-tool-id="img-rotate">
+                    <div class="tool-card-icon"><i class="bi bi-arrow-repeat"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Rotate Image</h3><p class="tool-card-desc">Putar gambar sesuai sudut</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-rotate"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Flip Image" data-tags="flip mirror cermin gambar" data-status="ready" data-tool-id="img-flip">
+                    <div class="tool-card-icon"><i class="bi bi-symmetry-horizontal"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Flip Image</h3><p class="tool-card-desc">Cerminkan gambar horizontal atau vertikal</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-flip"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Image Watermark" data-tags="watermark tanda air gambar" data-status="ready" data-tool-id="img-watermark">
+                    <div class="tool-card-icon"><i class="bi bi-droplet-half"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Watermark</h3><p class="tool-card-desc">Tambahkan watermark ke gambar</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-watermark"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Remove Background" data-tags="remove background hapus latar" data-status="soon" data-tool-id="img-remove-bg">
+                    <div class="tool-card-icon"><i class="bi bi-eraser"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Remove Background</h3><p class="tool-card-desc">Hapus latar belakang gambar</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="img-remove-bg"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="AI Background Remover" data-tags="ai background remover hapus latar otomatis" data-status="soon" data-tool-id="img-ai-bg">
+                    <div class="tool-card-icon"><i class="bi bi-magic"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">AI Background Remover</h3><p class="tool-card-desc">Hapus latar belakang dengan kecerdasan AI</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="img-ai-bg"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="AI Upscale" data-tags="ai upscale perbesar resolusi" data-status="soon" data-tool-id="img-ai-upscale">
+                    <div class="tool-card-icon"><i class="bi bi-arrows-angle-expand"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">AI Upscale</h3><p class="tool-card-desc">Perbesar resolusi gambar dengan AI</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="img-ai-upscale"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Blur Image" data-tags="blur kabur gambar efek" data-status="ready" data-tool-id="img-blur">
+                    <div class="tool-card-icon"><i class="bi bi-moisture"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Blur Image</h3><p class="tool-card-desc">Tambahkan efek blur pada gambar</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-blur"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Sharpen Image" data-tags="sharpen tajam gambar" data-status="ready" data-tool-id="img-sharpen">
+                    <div class="tool-card-icon"><i class="bi bi-brightness-high"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Sharpen Image</h3><p class="tool-card-desc">Pertajam detail gambar</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-sharpen"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Image to Text" data-tags="image text ocr extract" data-status="soon" data-tool-id="img-to-text">
+                    <div class="tool-card-icon"><i class="bi bi-card-text"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Image to Text</h3><p class="tool-card-desc">Ekstrak teks dari gambar via OCR</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="img-to-text"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Color Picker" data-tags="color picker warna" data-status="ready" data-tool-id="img-color-picker">
+                    <div class="tool-card-icon"><i class="bi bi-eyedropper"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Color Picker</h3><p class="tool-card-desc">Ambil kode warna dari gambar</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-color-picker"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Color Palette" data-tags="color palette palet warna" data-status="ready" data-tool-id="img-color-palette">
+                    <div class="tool-card-icon"><i class="bi bi-palette"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Color Palette</h3><p class="tool-card-desc">Generate palet warna dari gambar</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="img-color-palette"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="GIF Maker" data-tags="gif maker buat animasi" data-status="soon" data-tool-id="img-gif-maker">
+                    <div class="tool-card-icon"><i class="bi bi-filetype-gif"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">GIF Maker</h3><p class="tool-card-desc">Buat animasi GIF dari gambar</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="img-gif-maker"><i class="bi bi-heart"></i></button>
+                </a>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="category.js"></script>
+<script src="core.js"></script>
+</body>
+</html>

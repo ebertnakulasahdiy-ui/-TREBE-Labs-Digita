@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Audio & Video Tools — Konversi, edit, trim, merge audio dan video online.">
+    <meta name="keywords" content="video converter, mp4 to mp3, trim video, compress video, extract audio">
+    <meta name="author" content="TREBE Labs">
+    <meta name="theme-color" content="#0B0B0B">
+    <meta property="og:title" content="Audio & Video — TREBE Labs Digita">
+    <meta property="og:description" content="Tools lengkap untuk edit, konversi, dan kompres file audio serta video secara gratis.">
+    <meta property="og:type" content="website">
+    <title>Audio &amp; Video — TREBE Labs Digita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="category.css">
+</head>
+<body>
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header"><span class="sidebar-brand">TREBE</span><button class="sidebar-close" id="sidebarClose" aria-label="Tutup menu"><i class="bi bi-x-lg"></i></button></div>
+        <nav class="sidebar-nav"><ul>
+            <li><a href="index.html" class="nav-item active" data-page="fitur"><span class="nav-icon nav-icon--accent"><i class="bi bi-grid-fill"></i></span><span>Fitur</span></a></li>
+            <li><a href="index.html" class="nav-item" data-page="beranda"><span class="nav-icon"><i class="bi bi-house-door-fill"></i></span><span>Beranda</span></a></li>
+            <li><a href="#" class="nav-item" data-page="profil"><span class="nav-icon"><i class="bi bi-person-fill"></i></span><span>Profil</span></a></li>
+            <li><a href="#" class="nav-item" data-page="pengaturan"><span class="nav-icon"><i class="bi bi-gear-fill"></i></span><span>Pengaturan</span></a></li>
+        </ul></nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="main-wrapper">
+        <header class="app-header">
+            <div class="header-left">
+                <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu"><i class="bi bi-list"></i></button>
+                <a href="index.html" class="header-logo"><span class="logo-icon"><i class="bi bi-cpu-fill"></i></span><span class="logo-text"><span class="logo-primary">TREBE</span><span class="logo-secondary">Labs Digita</span></span></a>
+            </div>
+            <div class="header-center"><div class="search-box"><i class="bi bi-search search-icon"></i><input type="search" id="toolSearch" class="search-input" placeholder="Cari tools media..." autocomplete="off"></div></div>
+            <div class="header-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle tema"><i class="bi bi-sun-fill theme-icon--light"></i><span class="toggle-track"><span class="toggle-thumb"></span></span><i class="bi bi-moon-fill theme-icon--dark"></i></button>
+                <button class="avatar-btn" aria-label="Profil"><div class="avatar"><i class="bi bi-person-fill"></i></div></button>
+            </div>
+        </header>
+
+        <main class="cat-content-area">
+            <nav class="breadcrumb-nav"><a href="index.html">Dashboard</a><span class="separator"><i class="bi bi-chevron-right"></i></span><span class="current">Audio &amp; Video</span></nav>
+            <div class="page-header">
+                <div class="page-header-top"><div class="page-header-icon"><i class="bi bi-camera-video-fill"></i></div><h1>Audio &amp; Video</h1></div>
+                <p>Konversi, edit, trim, merge audio dan video secara online.</p>
+            </div>
+
+            <div class="toolbar">
+                <div class="toolbar-search"><i class="bi bi-search search-icon"></i><input type="search" id="toolSearch2" placeholder="Cari tools..." autocomplete="off"></div>
+                <div class="filter-chips">
+                    <button class="filter-chip active" data-filter="all">Semua</button>
+                    <button class="filter-chip" data-filter="ready">Ready</button>
+                    <button class="filter-chip" data-filter="soon">Coming Soon</button>
+                    <button class="filter-chip" data-filter="favorite">⭐ Favorit</button>
+                </div>
+            </div>
+            <div class="tools-count" id="toolsCount"></div>
+            <div class="cat-empty-state" id="catEmptyState" hidden><i class="bi bi-search"></i><p>Tools tidak ditemukan</p></div>
+
+            <div class="tool-grid" id="toolGrid">
+                <a href="#" class="tool-card" data-name="MP4 to MP3" data-tags="mp4 mp3 video audio convert" data-status="ready" data-tool-id="med-mp4-mp3">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-music"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">MP4 → MP3</h3><p class="tool-card-desc">Ekstrak audio MP3 dari video MP4</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-mp4-mp3"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="MP4 to WAV" data-tags="mp4 wav audio convert" data-status="ready" data-tool-id="med-mp4-wav">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-music"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">MP4 → WAV</h3><p class="tool-card-desc">Konversi video MP4 ke audio WAV</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-mp4-wav"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="MOV to MP4" data-tags="mov mp4 video convert apple" data-status="ready" data-tool-id="med-mov-mp4">
+                    <div class="tool-card-icon"><i class="bi bi-film"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">MOV → MP4</h3><p class="tool-card-desc">Konversi video Apple MOV ke MP4</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-mov-mp4"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="AVI to MP4" data-tags="avi mp4 video convert" data-status="ready" data-tool-id="med-avi-mp4">
+                    <div class="tool-card-icon"><i class="bi bi-film"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">AVI → MP4</h3><p class="tool-card-desc">Konversi format AVI ke MP4</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-avi-mp4"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="MKV to MP4" data-tags="mkv mp4 video convert" data-status="ready" data-tool-id="med-mkv-mp4">
+                    <div class="tool-card-icon"><i class="bi bi-film"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">MKV → MP4</h3><p class="tool-card-desc">Konversi format MKV ke MP4</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-mkv-mp4"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="MP4 to GIF" data-tags="mp4 gif video animasi convert" data-status="ready" data-tool-id="med-mp4-gif">
+                    <div class="tool-card-icon"><i class="bi bi-filetype-gif"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">MP4 → GIF</h3><p class="tool-card-desc">Ubah video MP4 menjadi animasi GIF</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-mp4-gif"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="GIF to MP4" data-tags="gif mp4 animasi video convert" data-status="ready" data-tool-id="med-gif-mp4">
+                    <div class="tool-card-icon"><i class="bi bi-camera-reels"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">GIF → MP4</h3><p class="tool-card-desc">Ubah animasi GIF menjadi video MP4</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-gif-mp4"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Video Compressor" data-tags="video compress kompres reduce" data-status="ready" data-tool-id="med-compress-vid">
+                    <div class="tool-card-icon"><i class="bi bi-file-earmark-zip"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Video Compressor</h3><p class="tool-card-desc">Kompres ukuran video tanpa kehilangan kualitas</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-compress-vid"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Video Trimmer" data-tags="video trim potong cut" data-status="ready" data-tool-id="med-trim-vid">
+                    <div class="tool-card-icon"><i class="bi bi-scissors"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Video Trimmer</h3><p class="tool-card-desc">Potong bagian video sesuai durasi</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-trim-vid"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Merge Video" data-tags="merge gabung video combine" data-status="ready" data-tool-id="med-merge-vid">
+                    <div class="tool-card-icon"><i class="bi bi-intersect"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Merge Video</h3><p class="tool-card-desc">Gabungkan beberapa video menjadi satu</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-merge-vid"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Crop Video" data-tags="crop potong area video" data-status="ready" data-tool-id="med-crop-vid">
+                    <div class="tool-card-icon"><i class="bi bi-crop"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Crop Video</h3><p class="tool-card-desc">Potong area frame video</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-crop-vid"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Rotate Video" data-tags="rotate putar video" data-status="ready" data-tool-id="med-rotate-vid">
+                    <div class="tool-card-icon"><i class="bi bi-arrow-repeat"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Rotate Video</h3><p class="tool-card-desc">Putar orientasi video</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-rotate-vid"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Extract Audio" data-tags="extract audio ambil suara video" data-status="ready" data-tool-id="med-extract-audio">
+                    <div class="tool-card-icon"><i class="bi bi-music-note-beamed"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Extract Audio</h3><p class="tool-card-desc">Ambil audio dari file video</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-extract-audio"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Extract Frame" data-tags="extract frame screenshot video" data-status="ready" data-tool-id="med-extract-frame">
+                    <div class="tool-card-icon"><i class="bi bi-image"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Extract Frame</h3><p class="tool-card-desc">Ambil screenshot frame dari video</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-extract-frame"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Subtitle Generator" data-tags="subtitle caption teks video" data-status="soon" data-tool-id="med-subtitle">
+                    <div class="tool-card-icon"><i class="bi bi-badge-cc"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Subtitle Generator</h3><p class="tool-card-desc">Generate subtitle otomatis untuk video</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="med-subtitle"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Trim Audio" data-tags="trim audio potong suara" data-status="ready" data-tool-id="med-trim-audio">
+                    <div class="tool-card-icon"><i class="bi bi-soundwave"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Trim Audio</h3><p class="tool-card-desc">Potong file audio sesuai durasi</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-trim-audio"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Merge Audio" data-tags="merge gabung audio combine" data-status="ready" data-tool-id="med-merge-audio">
+                    <div class="tool-card-icon"><i class="bi bi-music-note-list"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Merge Audio</h3><p class="tool-card-desc">Gabungkan beberapa file audio</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-merge-audio"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Noise Remover" data-tags="noise remove hapus kebisingan audio" data-status="soon" data-tool-id="med-noise">
+                    <div class="tool-card-icon"><i class="bi bi-volume-mute"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Noise Remover</h3><p class="tool-card-desc">Hapus noise dari file audio</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="med-noise"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Audio Speed" data-tags="audio speed kecepatan tempo" data-status="ready" data-tool-id="med-audio-speed">
+                    <div class="tool-card-icon"><i class="bi bi-speedometer"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Audio Speed</h3><p class="tool-card-desc">Ubah kecepatan putar audio</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-audio-speed"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Video Speed" data-tags="video speed kecepatan slow fast" data-status="ready" data-tool-id="med-video-speed">
+                    <div class="tool-card-icon"><i class="bi bi-fast-forward"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Video Speed</h3><p class="tool-card-desc">Ubah kecepatan putar video</p></div>
+                    <span class="badge-status badge-ready">Ready</span><button class="fav-btn" data-tool-id="med-video-speed"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Screen Recorder" data-tags="screen recorder rekam layar" data-status="soon" data-tool-id="med-screen-rec">
+                    <div class="tool-card-icon"><i class="bi bi-display"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Screen Recorder</h3><p class="tool-card-desc">Rekam layar langsung dari browser</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="med-screen-rec"><i class="bi bi-heart"></i></button>
+                </a>
+                <a href="#" class="tool-card" data-name="Voice Recorder" data-tags="voice recorder rekam suara mikrofon" data-status="soon" data-tool-id="med-voice-rec">
+                    <div class="tool-card-icon"><i class="bi bi-mic"></i></div>
+                    <div class="tool-card-info"><h3 class="tool-card-name">Voice Recorder</h3><p class="tool-card-desc">Rekam suara langsung dari mikrofon</p></div>
+                    <span class="badge-status badge-soon">Coming Soon</span><button class="fav-btn" data-tool-id="med-voice-rec"><i class="bi bi-heart"></i></button>
+                </a>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="category.js"></script>
+<script src="core.js"></script>
+</body>
+</html>
